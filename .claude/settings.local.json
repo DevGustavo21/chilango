@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(npx --yes create-next-app@latest . --ts --tailwind --app --eslint --src-dir --import-alias \"@/*\" --turbopack --no-git --yes)",
+      "Bash(npx --yes create-next-app@latest chilango-site --ts --tailwind --app --eslint --src-dir --import-alias \"@/*\" --turbopack --no-git --yes)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3000)",
+      "Bash(npm i *)",
+      "Bash(node shot.mjs)",
+      "Bash(npx tsc *)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(lsof -nP -iTCP -sTCP:LISTEN)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(curl -sL -A \"Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\) AppleWebKit/537.36 Chrome/120 Safari/537.36\" \"https://chilangopeppers.com/product/salsa-picante-jolokia/\" -o p1.html -w \"%{http_code} %{size_download}\\\\n\")",
+      "Bash(node -e ' *)"
+    ]
+  }
+}
