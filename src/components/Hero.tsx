@@ -167,27 +167,6 @@ export function Hero() {
           </a>
         </motion.div>
       </div>
-
-      {/* Indicador de scroll */}
-      <motion.a
-        href="#sabores"
-        aria-label="Bajar a los sabores"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.2 }}
-        className="absolute bottom-24 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 md:bottom-28"
-      >
-        <span className="font-stamp text-hueso/60 text-[0.6rem] tracking-[0.3em] uppercase">
-          Bajá
-        </span>
-        <motion.span
-          animate={{ y: [0, 9, 0] }}
-          transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
-          className="bg-amarillo text-ink flex h-9 w-9 items-center justify-center text-lg font-bold"
-        >
-          ↓
-        </motion.span>
-      </motion.a>
     </section>
   );
 }

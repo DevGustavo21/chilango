@@ -108,12 +108,18 @@ export function Nav() {
   return (
     <>
       <header
-        className={`fixed top-0 right-0 left-0 z-50 transition-colors duration-200 ${
+        className={`fixed inset-x-0 top-0 z-50 pt-[env(safe-area-inset-top,0px)] transition-colors duration-200 [transform:translateZ(0)] ${
           pegado || menuAbierto
             ? "bg-ink/95 border-rojo border-b-4 backdrop-blur-sm"
             : ""
         }`}
       >
+        {(pegado || menuAbierto) && (
+          <span
+            aria-hidden
+            className="bg-ink/95 pointer-events-none absolute inset-x-0 bottom-full h-[50vh]"
+          />
+        )}
         <nav className="mx-auto flex max-w-[1500px] items-center justify-between gap-4 px-4 py-3 sm:px-8">
           <LogoLink priority logoClassName="h-14 w-auto sm:h-16 lg:h-[4.5rem]" />
 

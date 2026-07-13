@@ -59,7 +59,7 @@ export default function RootLayout({
       lang="es-NI"
       className={`${anton.variable} ${archivo.variable} ${spaceMono.variable} h-full`}
     >
-      <body className="grain-fixed min-h-full">
+      <body className="grain-fixed min-h-full" suppressHydrationWarning>
         <CarritoProvider>
           {children}
           <CarritoDrawer />
